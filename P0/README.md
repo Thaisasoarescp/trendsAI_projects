@@ -1,5 +1,5 @@
 # ELAS INDEPENDENTES 🌷
-### Assistente de orientação informativa sobre os direitos das mulheres no Brasil
+### Assistente de orientação informativa para mulheres no Brasil
 
 ## 1. Apresentação do projeto
 
