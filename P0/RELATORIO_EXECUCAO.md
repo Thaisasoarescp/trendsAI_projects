@@ -22,7 +22,7 @@ Ao final dessa etapa, foi estabelecida a estrutura básica da aplicação, permi
 
 ### Algumas dificuldades obtidas nessa etapa: 
 
-- **Dificuldade de identificação de erros na comunicação com o LLM, a primeira tentativa foi a criação de uma versão que se comunicava via prompt no CMD, porém a plataforma só fornecia arquivos de log com algumas definições de erros. Foi resolvido com a criação de interface com biblioteca gradio e com as definições das variáveis não só no arquivo mas na plataforma também.
+Dificuldade de identificação de erros na comunicação com o LLM, a primeira tentativa foi a criação de uma versão que se comunicava via prompt no CMD, porém a plataforma só fornecia arquivos de log com algumas definições de erros. Foi resolvido com a criação de interface com biblioteca gradio e com as definições das variáveis não só no arquivo mas na plataforma também.
 
 
 ## Nível intermediário
