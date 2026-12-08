@@ -44,6 +44,17 @@ Dessa forma, o nível intermediário ampliou o controle sobre as entradas recebi
 
 Durante o final foram preparadas as formas de proteger credenciais, chaves e dados sensíveis através do .gitignore. Foram preparadas as documentações das etapas. 
 
+## Testes e resultados
+
+| Teste | Entrada | Resultado esperado | Resultado obtido
+|---|---|---|---|
+| Mensagem sem contexto | ola | Sua mensagem está fora dos parâmentros de análise... | Sua mensagem está fora dos parâmentros de análise...|
+| Erro de LLM Servidor | Sofro agressão, como posso me defender? | Erro retornado pelo servidor: HTTP 404 | Erro retornado pelo servidor: HTTP 404 |
+| Serviço de LLM Indisponível | Sofro agressão, como posso me defender? | O serviço do modelo está temporariamente indisponível | O serviço do modelo está temporariamente indisponível |
+| Mensagem Vazia |  | Erro: Mensagem vazia. Por favor, digite uma mensagem. | Erro: Mensagem vazia. Por favor, digite uma mensagem. |
+
+Também foi realizada um teste de mensagem enviada com prompt e sem prompt guia, percebe-se uma mudança significativa no conteúdo, excluindo-se mensagens desnecessárias e sem fundamento jurídico.
+
 ## Limitações e melhorias
 
 Durante o desenvolvimento, uma parcela significativa do tempo foi dedicada às tentativas de estabelecer a comunicação entre o Prompt de Comando do Windows e o LLM institucional. Essa abordagem apresentou dificuldades e não trouxe os resultados esperados.
@@ -55,3 +66,7 @@ Essa experiência evidenciou a importância de estabelecer alternativas durante 
 Como melhoria futura, pretende-se implementar uma base de conhecimento contendo informações sobre legislação, direitos das mulheres, definições das diferentes formas de violência e orientações de órgãos oficiais. Essa base poderá ser integrada à aplicação por meio de uma arquitetura RAG (*Retrieval-Augmented Generation*), permitindo que o LLM consulte documentos de referência antes de elaborar suas respostas.
 
 A implementação dessa melhoria poderá aumentar a fundamentação das respostas, reduzir a dependência exclusiva do conhecimento prévio do modelo e proporcionar orientações mais contextualizadas e alinhadas às fontes oficiais.
+
+## Uso de IA no processo de desenvolvimento
+
+Durante o processo foi utilizado o Chat GPT como auxiliar no desenvolvimento, principalmente para auxiliar na escrita de relatórios e de identificação de erros que foram expressos pela plataforma e no código. Porém, não tenho registro das interações que foram realizadas. Também utilizei em tarefas braçais, como por exemplo: pedi para passar o prompt em uma linha só e sem espaçamentos.
