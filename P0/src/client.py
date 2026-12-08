@@ -18,7 +18,7 @@ system = os.getenv("SYSTEM_PROMPT")
 
 #Variáveis para auxiliar na chamada dentro do assunto do agente
 palavras_chave = ["violência", "violencia", "abuso", "agressão", "agressao", "ameaça", "ameaca", "assédio", "assedio", "estupro", "perseguição", "perseguicao", "agredida", "agredido", "espancamento", 
-                  "violência doméstica", "violencia domestica", "violência", "psicológica", "psicologica", "perigo", "medo", "sexo", "sexual", "bater", "enforcar", "estrangular", "tapa", "soco", "chute", "chutar", "ferimento", "hematoma", "lesão", "queimar", 
+                  "violência doméstica", "violencia domestica", "violência", "psicológica", "psicologica", "perigo", "medo", "sexo", "sexual", "bate", "enforca", "estrangula", "tapa", "soco", "chute", "chutar", "ferimento", "hematoma", "lesão", "queimar", 
                   "humilha", "manipula", "xinga", "controla", "intimida"]
 
 
